@@ -1,1 +1,3 @@
-Use the table of contents on the right.
+"Two roads diverged in a wood and I - I took the one less traveled by, and that has made all the difference."
+
+-Robert Frost
