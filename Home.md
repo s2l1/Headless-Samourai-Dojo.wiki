@@ -1,1 +1,13 @@
-Welcome to the Headless-Samourai-Dojo wiki!
+# Welcome to the Headless Dojo guide!
+
+## Default Dojo Setup:
+https://github.com/s2l1/Headless-Samourai-Dojo/blob/master/Default_Dojo_Setup.md
+
+## Default Dojo Setup Script:
+https://github.com/s2l1/Headless-Samourai-Dojo/blob/master/Default_Dojo_Setup_Script.sh
+
+## Advanced Dojo Setup:
+https://github.com/s2l1/Headless-Samourai-Dojo/blob/master/Advanced_Dojo_Setup.md
+
+## Optional Advanced Dojo Setup Script:
+https://github.com/s2l1/Headless-Samourai-Dojo/blob/master/Default_Dojo_Setup_Script.sh
