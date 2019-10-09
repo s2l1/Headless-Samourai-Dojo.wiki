@@ -1,4 +1,4 @@
-# Welcome to the Headless Dojo guide!
+# Welcome to the Headless Dojo guide for Odroid N2!
 
 ## Default Dojo Setup:
 https://github.com/s2l1/Headless-Samourai-Dojo/blob/master/Default_Dojo_Setup.md
